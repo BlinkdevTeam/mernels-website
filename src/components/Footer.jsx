@@ -7,7 +7,7 @@ const Footer = ({ setPage, C }) => (
           <path d="M90 4 C130 4,176 30,176 44 C176 58,130 84,90 84 C50 84,4 58,4 44 C4 30,50 4,90 4Z" fill="rgba(255,255,255,0.15)" />
           <text x="90" y="51" textAnchor="middle" fontFamily="'Playfair Display',Georgia,serif" fontSize="28" fontStyle="italic" fill="white">MerNel's</text>
         </svg>
-        <p className="text-sm mt-3 max-w-[220px] leading-relaxed">Artisan cakes made with love, delivered fresh across Metro Manila since 2008.</p>
+        <p className="text-sm mt-3 max-w-[220px] leading-relaxed">The Home of the Famous Chocolate Cake</p>
       </div>
       {[
         { title: "Navigate", items: [["Home","home"],["Shop","shop"],["About","about"],["Contact","contact"]] },
@@ -32,7 +32,7 @@ const Footer = ({ setPage, C }) => (
       </div>
     </div>
     <div className="border-t pt-6 flex flex-wrap justify-between gap-2 text-xs" style={{ borderColor: "rgba(255,255,255,0.1)" }}>
-      <p>© 2025 MerNel's Artisan Cakes. All rights reserved.</p>
+      <p>© 2025 MerNel's Cake. All rights reserved.</p>
       <p>hello@mernels.com</p>
     </div>
   </footer>
